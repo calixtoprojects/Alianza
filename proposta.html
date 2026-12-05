@@ -148,13 +148,34 @@
 
   .price-box{
     background:rgba(217,70,168,.08);border:1px solid rgba(217,70,168,.2);
-    border-radius:14px;padding:28px;text-align:center;margin-bottom:24px;
+    border-radius:14px;padding:28px;text-align:center;margin-bottom:16px;
   }
   .price-addon .price-box{
     background:rgba(245,158,11,.06);border-color:rgba(245,158,11,.15);
   }
   .price-box .amount{font-size:clamp(40px,5vw,52px);font-weight:900;letter-spacing:-.02em}
   .price-box .period{font-size:13px;color:var(--muted);margin-top:4px}
+
+  .price-phases{
+    display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px;
+  }
+  .phase{
+    background:var(--bg-card-2);border:1px solid var(--line);
+    border-radius:12px;padding:18px;text-align:center;
+  }
+  .phase .phase-label{
+    font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--muted);display:block;margin-bottom:6px;
+  }
+  .phase .phase-amount{
+    font-size:clamp(24px,3vw,32px);font-weight:900;letter-spacing:-.02em;display:block;
+  }
+  .phase .phase-detail{
+    font-size:12px;color:var(--muted-2);margin-top:4px;display:block;line-height:1.4;
+  }
+  .phase-impl{border-color:rgba(217,70,168,.2)}
+  .phase-impl .phase-label{color:var(--accent)}
+  .phase-cont .phase-label{color:var(--green)}
 
   .price-divider{border:0;border-top:1px solid var(--line);margin:20px 0}
 
@@ -168,6 +189,13 @@
     font-size:14px;color:var(--muted);line-height:1.6;margin-bottom:18px;
   }
   .price-note strong{color:var(--ink-2);font-weight:600}
+
+  .impl-note{
+    background:rgba(217,70,168,.06);border:1px solid rgba(217,70,168,.15);
+    border-radius:12px;padding:18px 20px;margin-bottom:20px;
+    font-size:13.5px;color:var(--ink-2);line-height:1.6;
+  }
+  .impl-note strong{font-weight:700;color:var(--accent)}
 
   .ai-block{
     background:var(--bg-card-2);border:1px solid var(--line);
@@ -260,11 +288,11 @@
     <span class="eyebrow">Proposta Comercial</span>
     <h1>Vamos acelerar<br>as <span class="accent">vendas.</span></h1>
     <p class="lead">
-      Gestão integrada de redes, tráfego, captação e acompanhamento comercial com o Método Matrículas 2.0. Uma operação completa para os três polos.
+      Gestão completa de marketing, tráfego e captação com o Método Matrículas Previsíveis. Uma operação estruturada do zero para transformar leads em matrículas nos dois polos.
     </p>
     <div class="hero-tags" style="margin-top:28px">
-      <span class="hero-tag"><span class="dot"></span> Três polos inclusos</span>
-      <span class="hero-tag"><span class="dot"></span> Período mínimo de 3 meses</span>
+      <span class="hero-tag"><span class="dot"></span> Dois polos inclusos</span>
+      <span class="hero-tag"><span class="dot"></span> Contrato de 6 meses</span>
     </div>
   </div>
 </header>
@@ -274,51 +302,51 @@
   <div class="wrap">
     <div class="section-header">
       <span class="eyebrow-sm">O que está incluso</span>
-      <h2>Serviços da proposta</h2>
-      <p class="lead">Cada serviço trabalha em conjunto, criando um funil completo de captação e conversão de matrículas.</p>
+      <h2>Tudo o que a operação precisa</h2>
+      <p class="lead">Cada serviço funciona como uma engrenagem do mesmo sistema. Juntos, criam um funil completo de captação e conversão de matrículas.</p>
     </div>
 
     <div class="services-grid">
       <div class="service-card">
         <span class="service-num">01</span>
         <h4>Gerenciamento das Redes Sociais</h4>
-        <p>Planejamento, criação e publicação de conteúdo estratégico nas redes sociais dos três polos, focado em engajamento e atração de potenciais alunos.</p>
+        <p>Planejamento, criação e publicação de conteúdo estratégico para os dois polos, com foco em engajamento e atração de potenciais alunos.</p>
       </div>
       <div class="service-card">
         <span class="service-num">02</span>
         <h4>Gestão de Tráfego Pago</h4>
-        <p>Campanhas em Meta Ads e Google Ads com estratégias otimizadas para captação de leads qualificados e geração de matrículas.</p>
+        <p>Campanhas em Meta Ads e Google Ads otimizadas para captação de leads qualificados e geração direta de matrículas.</p>
       </div>
       <div class="service-card">
         <span class="service-num">03</span>
         <h4>Estratégia de Captação Orgânica e Paga</h4>
-        <p>Integração entre conteúdo orgânico e investimento em mídia paga para maximizar alcance e conversão em cada etapa do funil.</p>
+        <p>Integração entre conteúdo orgânico e mídia paga para maximizar alcance e conversão em cada etapa do funil.</p>
       </div>
       <div class="service-card">
         <span class="service-num">04</span>
         <h4>Estratégia de Captação Off-line</h4>
-        <p>Ações presenciais, materiais impressos e estratégias de ativação local para complementar a captação digital nos três polos.</p>
+        <p>Ações presenciais, materiais impressos e ativações locais que complementam a captação digital nos dois polos.</p>
       </div>
       <div class="service-card">
         <span class="service-num">05</span>
         <h4>Acompanhamento com a Equipe de Vendas</h4>
-        <p>Reuniões de alinhamento e suporte direto à equipe comercial para garantir que os leads gerados sejam convertidos em matrículas efetivas.</p>
+        <p>Alinhamento direto com a equipe comercial para garantir que cada lead gerado seja conduzido até a matrícula efetiva.</p>
       </div>
       <div class="service-card">
         <span class="service-num">06</span>
-        <h4>Aplicação do Método Matrículas 2.0</h4>
-        <p>Metodologia focada em conversão educacional, com funis específicos para cada etapa da jornada do aluno, do primeiro contato à matrícula.</p>
+        <h4>Método Matrículas Previsíveis</h4>
+        <p>Metodologia própria com funis específicos para cada etapa da jornada do aluno, do primeiro contato à efetivação da matrícula.</p>
       </div>
       <div class="service-card full">
         <span class="service-num">07</span>
         <h4>Planejamento de Ações</h4>
-        <p>Calendário estratégico de ações mensais e sazonais, incluindo campanhas de vestibular, rematrícula, datas comemorativas e eventos dos polos.</p>
+        <p>Calendário estratégico mensal e sazonal, incluindo campanhas de vestibular, rematrícula, datas comemorativas e eventos dos polos.</p>
       </div>
     </div>
 
     <div class="method-block">
-      <h3>Método Matrículas 2.0</h3>
-      <p>Nossa metodologia une captação digital e off-line com acompanhamento comercial em tempo real. Em vez de apenas gerar leads, acompanhamos cada contato desde o interesse inicial até a efetivação da matrícula, garantindo que nenhuma oportunidade seja perdida no caminho.</p>
+      <h3>Método Matrículas Previsíveis</h3>
+      <p>Captação digital e off-line integradas ao acompanhamento comercial em tempo real. Em vez de apenas gerar leads, acompanhamos cada contato do interesse inicial até a efetivação da matrícula, para que nenhuma oportunidade se perca no caminho. Nos dois primeiros meses, construímos toda a estrutura: site, funis, integrações e processos da equipe.</p>
     </div>
   </div>
 </section>
@@ -329,19 +357,32 @@
     <div class="section-header">
       <span class="eyebrow-sm">Investimento</span>
       <h2>Valores transparentes</h2>
-      <p class="lead">Investimento mensal com compromisso de 3 meses para consolidação dos resultados.</p>
+      <p class="lead">Contrato de 6 meses com duas fases de investimento: implantação e continuidade.</p>
     </div>
 
     <div class="pricing-grid">
       <!-- Main -->
       <div class="price-card price-main">
-        <div class="price-label">Plano Completo · 3 Polos</div>
+        <div class="price-label">Plano Completo · 2 Polos</div>
         <h3>Gestão Integrada de Marketing</h3>
-        <p class="desc">Todos os 7 serviços inclusos para os três polos em um único investimento.</p>
+        <p class="desc">Todos os 7 serviços inclusos para os dois polos. Contrato de 6 meses com investimento escalonado.</p>
 
-        <div class="price-box">
-          <div class="amount">R$ 2.600</div>
-          <div class="period">mensal · mínimo 3 meses</div>
+        <div class="price-phases">
+          <div class="phase phase-impl">
+            <span class="phase-label">Meses 1 e 2</span>
+            <span class="phase-amount">R$ 3.000</span>
+            <span class="phase-detail">Implantação</span>
+          </div>
+          <div class="phase phase-cont">
+            <span class="phase-label">Meses 3 a 6</span>
+            <span class="phase-amount">R$ 2.600</span>
+            <span class="phase-detail">Continuidade</span>
+          </div>
+        </div>
+
+        <div class="impl-note">
+          <strong>Por que o valor é maior nos 2 primeiros meses?</strong><br>
+          A fase de implantação inclui a construção do site e a integração completa do Método Matrículas Previsíveis: configuração de funis, automações, processos comerciais e toda a estrutura necessária para a operação rodar com previsibilidade a partir do terceiro mês.
         </div>
 
         <hr class="price-divider">
@@ -352,8 +393,9 @@
           <li>Estratégia de captação orgânica e paga</li>
           <li>Estratégia de captação off-line</li>
           <li>Acompanhamento com a equipe de vendas</li>
-          <li>Aplicação do Método Matrículas 2.0</li>
+          <li>Aplicação do Método Matrículas Previsíveis</li>
           <li>Planejamento mensal de ações</li>
+          <li>Construção do site institucional</li>
           <li>Relatórios de performance</li>
           <li>Suporte por WhatsApp</li>
         </ul>
@@ -366,7 +408,7 @@
           <span class="badge-opt">Opcional</span>
         </div>
         <h3>Organização Total do Funil</h3>
-        <p class="desc">Sistema centralizado para gerenciar todos os leads e matrículas dos três polos em um só lugar.</p>
+        <p class="desc">Sistema centralizado para gerenciar todos os leads e matrículas dos dois polos em um só lugar.</p>
 
         <div class="price-box">
           <div class="amount">R$ 199</div>
@@ -391,7 +433,7 @@
         <hr class="price-divider">
         <p class="price-note">
           <strong>Por que ter um CRM?</strong><br>
-          Sem um CRM, leads se perdem entre planilhas e mensagens. O sistema centraliza cada contato, organiza o funil por etapa e mostra exatamente onde cada potencial aluno está, para que a equipe de vendas saiba quem abordar e quando, sem deixar nenhuma matrícula escapar.
+          Sem um CRM, leads se perdem entre planilhas e mensagens. O sistema centraliza cada contato, organiza o funil por etapa e mostra exatamente onde cada potencial aluno está, para que a equipe saiba quem abordar e quando, sem deixar nenhuma matrícula escapar.
         </p>
 
         <ul class="price-list">
@@ -416,7 +458,7 @@
     <div class="guarantee">
       <span class="guarantee-icon">🛡️</span>
       <div>
-        <p><strong>Compromisso com resultados.</strong> Solicitamos um período mínimo de 3 meses para a consolidação dos resultados. Esse tempo é necessário para a maturação das campanhas, construção de audiência e otimização contínua do funil de captação.</p>
+        <p><strong>Compromisso com resultados.</strong> O contrato de 6 meses garante tempo suficiente para construir a estrutura, maturar as campanhas, consolidar a audiência e entregar resultados consistentes e mensuráveis.</p>
       </div>
     </div>
   </div>
@@ -428,24 +470,24 @@
     <div class="section-header" style="text-align:center">
       <span class="eyebrow-sm" style="text-align:center">Cronograma</span>
       <h2>O caminho até os resultados</h2>
-      <p class="lead" style="margin:14px auto 0">Os 3 meses de operação são divididos em fases claras para garantir a melhor entrega.</p>
+      <p class="lead" style="margin:14px auto 0">Os 6 meses de operação são divididos em fases claras para garantir a melhor entrega.</p>
     </div>
 
     <div class="timeline">
       <div class="timeline-card">
         <span class="timeline-num">1</span>
-        <h4>Mês 1 · Estruturação</h4>
-        <p>Diagnóstico, planejamento estratégico, configuração das ferramentas e início das primeiras campanhas.</p>
+        <h4>Meses 1–2 · Implantação</h4>
+        <p>Construção do site, configuração do método, estruturação dos funis, integração das ferramentas e início das primeiras campanhas.</p>
       </div>
       <div class="timeline-card">
         <span class="timeline-num">2</span>
-        <h4>Mês 2 · Aceleração</h4>
-        <p>Otimização de campanhas com dados reais, escala do que funciona e ajuste do funil de conversão.</p>
+        <h4>Meses 3–4 · Aceleração</h4>
+        <p>Otimização de campanhas com dados reais, escala do que funciona e refinamento do funil de conversão com a equipe de vendas.</p>
       </div>
       <div class="timeline-card">
         <span class="timeline-num">3</span>
-        <h4>Mês 3 · Consolidação</h4>
-        <p>Resultados consistentes, processos rodando e equipe de vendas integrada ao fluxo de leads.</p>
+        <h4>Meses 5–6 · Consolidação</h4>
+        <p>Resultados previsíveis, processos maduros e equipe de vendas integrada ao fluxo contínuo de leads qualificados.</p>
       </div>
     </div>
   </div>
